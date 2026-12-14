@@ -21,6 +21,8 @@ Vectors include a cross-product of boundary values and 1,000 deterministic rando
 
 ## Reproduce
 
+The synth pass already runs ABC. A second abc -fast pass failed on Yosys 0.71+230. With that redundant pass removed, both simulations passed 8,200 vectors each and all 32 output bits proved equivalent.
+
 Install Python 3, Icarus Verilog, and Yosys. From the root:
 
 ```bash
