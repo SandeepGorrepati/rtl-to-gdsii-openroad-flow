@@ -1,8 +1,8 @@
-# RTL synthesis and netlist-equivalence flow
+# Sky130 HD RTL-to-GDSII flow for a 32-bit ALU
 
 ![Verification](https://github.com/SandeepGorrepati/rtl-to-gdsii-openroad-flow/actions/workflows/verify.yml/badge.svg)
 
-A reproducible free-tool flow for a 32-bit combinational ALU: independent functional simulation, fresh Yosys synthesis, gate-level simulation, and formal combinational equivalence. The repository keeps its historical RTL-to-GDSII name; completed work stops at a generic gate-level netlist. No routed GDSII, Sky130 implementation, signoff timing, area in square micrometers, or power result is claimed.
+The 32-bit combinational ALU was synthesized, placed, routed, extracted and streamed to GDSII in a local OpenROAD run. [Physical implementation evidence and reproduction](physical/README.md) covers constraints, layout readback, verification and limitations. The GitHub workflow covers functional simulation, generic synthesis and equivalence only.
 
 ## Design
 
@@ -37,17 +37,6 @@ yosys -s scripts/equiv.ys
 ```
 
 CI saves fresh synthesis/equivalence logs and the generated netlist as artifacts. A scoreboard mismatch, timeout, synthesis error, or unproven equivalence fails the workflow. The older checked-in netlist/report are historical outputs; use a fresh run's artifacts for current tool-dependent cell statistics.
+## Related work
 
-## Relationship to the timing exercise
-
-This repository's design is a **32-bit combinational ALU**, with independent
-RTL/netlist simulation and combinational equivalence as its main deliverables.
-The separate [`synth-sta` learning exercise](https://github.com/SandeepGorrepati/synth-sta)
-uses an **8-bit registered ALU** for synthesis statistics and timing-flow exploration.
-They are distinct designs, not two completed RTL-to-GDSII projects.
-
-## Physical implementation scope
-
-Floorplanning, placement, clock-tree synthesis, routing, extraction, and GDSII export remain future work. There is no PDK/liberty/SDC-backed timing constraint or physical signoff in this repository. Generic-cell counts are not standard-cell area or a measured PPA result.
-
-This supporting project demonstrates synthesis reproducibility and transformation verification. It is not presented as completed RTL-to-GDSII experience. See [upgrade validation](proof/UPGRADE_VALIDATION.md).
+The [registered ALU timing exercise](https://github.com/SandeepGorrepati/synth-sta) uses a separate 8-bit design. Its 2 ns timing experiment is independent of this combinational ALU's 10 ns virtual I/O constraint. [Previous synthesis validation](proof/UPGRADE_VALIDATION.md) records the earlier project stage.

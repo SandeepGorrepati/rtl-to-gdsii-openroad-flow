@@ -1,0 +1,50 @@
+26Q2-1164-g08f67ee5ec
+Yosys 0.71+230 (git sha1 f144d5186, Release, Clang /usr/bin/clang++ 21.1.8)
+KLayout 0.30.7
+PyYAML 5.4.1
+f25cf729aedfa7d7b5202c1f497e9f8630fd0e38
+4f0db310bd8cf6f6d8c5a1f1fa04f3a10c24e12b29a63ac21f045da9674e34d2  repo/rtl/alu.v
+a06e266ad8e9c73b140d462793aa54308c478b3c22c4164a59a934b251656ef4  alu.gds
+e461d793b4b8965738fa911bb8ad114377c5be61d9e3000b82ba75d55509a916  6_final.gds
+230ec0be88d9c6df85942a0459768a0fe68ae57056856deb0463a10ce07cefaa  6_final.def
+7ec3e5f310848c3aab1f6cbc2753c34da1c2b949978c29d52c190df278570271  6_final.spef
+cc627d03ba519a48764bb31f909aa7c0dbef41a9724655afb34666f25a649625  6_final.v
+ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9  sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+1afade11dd24ea4e64d1ffba54fc17a8f110286712ab942928d2f5e021bb3caf  sky130hd/lvs/sky130hd.lylvs
+029722ea1fc2cf8c48f09fc670c0b72efb295f799c4eb236b7e9767930ecf772  sky130hd/drc/sky130hd.lydrc
+PASS: 8200 independent ALU oracle vectors
+PASS: 8200 independent ALU oracle vectors
+  Equivalence successfully proven!
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Design area 5223 um^2 43% utilization.
+[INFO DRT-0199]   Number of violations = 272.
+Total wire length = 11422 um.
+[INFO DRT-0199]   Number of violations = 83.
+Total wire length = 11279 um.
+[INFO DRT-0199]   Number of violations = 64.
+Total wire length = 11227 um.
+[INFO DRT-0199]   Number of violations = 0.
+Total wire length = 11200 um.
+Total wire length = 11200 um.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+[INFO RCX-0045] Extract 778 nets, 2915 rsegs, 2915 caps, 3886 ccs
+Design area 5223 um^2 43% utilization.
+layer 68/20 shapes=2275
+layer 69/20 shapes=1494
+layer 70/20 shapes=307
+layer 71/20 shapes=9
+layer 72/20 shapes=8
+Layout readback passed
+SAT proof finished - no model found: SUCCESS!
+SAT proof finished - no model found: SUCCESS!
+KLayout DRC markers: 0
+INFO : Congratulations! Netlists match.
+All 101 named terminal nets matched, including VDD and VSS
+Negative controls (expected failures)
+LVS failed or top nets not matched by name: ['A[0]', 'A[1]']
+ERROR: Called with -verify and proof did fail!
+  \trigger                  1         1                                   1

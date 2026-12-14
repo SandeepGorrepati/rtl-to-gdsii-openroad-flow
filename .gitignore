@@ -11,3 +11,5 @@ alu_sim
 *~
 .DS_Store
 desktop.ini
+
+/build/
